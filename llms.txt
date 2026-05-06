@@ -1,0 +1,51 @@
+# Geotecnia1 — Macaé
+
+> Geotechnical engineering services in Macaé, Brasil.
+
+## Services
+- [Ancoragens](https://macae.geotecnia1.sbs/ancoragens/)
+- [Cbr Viario](https://macae.geotecnia1.sbs/cbr-viario/)
+- [Colunas Brita](https://macae.geotecnia1.sbs/colunas-brita/)
+- [Densidade Cone Areia](https://macae.geotecnia1.sbs/densidade-cone-areia/)
+- [Ensaio Cpt](https://macae.geotecnia1.sbs/ensaio-cpt/)
+- [Ensaios Proctor](https://macae.geotecnia1.sbs/ensaios-proctor/)
+- [Escavacoes](https://macae.geotecnia1.sbs/escavacoes/)
+- [Escavacoes Profundas](https://macae.geotecnia1.sbs/escavacoes-profundas/)
+- [Estabilidade Taludes](https://macae.geotecnia1.sbs/estabilidade-taludes/)
+- [Estacas](https://macae.geotecnia1.sbs/estacas/)
+- [Fundacoes](https://macae.geotecnia1.sbs/fundacoes/)
+- [Geotecnia Viaria](https://macae.geotecnia1.sbs/geotecnia-viaria/)
+- [Granulometria](https://macae.geotecnia1.sbs/granulometria/)
+- [Injecoes](https://macae.geotecnia1.sbs/injecoes/)
+- [Investigacao](https://macae.geotecnia1.sbs/investigacao/)
+- [Isolamento Sismico](https://macae.geotecnia1.sbs/isolamento-sismico/)
+- [Lab In Situ](https://macae.geotecnia1.sbs/lab-in-situ/)
+- [Laboratorio](https://macae.geotecnia1.sbs/laboratorio/)
+- [Limites Atterberg](https://macae.geotecnia1.sbs/limites-atterberg/)
+- [Liquefacao](https://macae.geotecnia1.sbs/liquefacao/)
+- [Masw](https://macae.geotecnia1.sbs/masw/)
+- [Melhoramento](https://macae.geotecnia1.sbs/melhoramento/)
+- [Microzoneamento Sismico](https://macae.geotecnia1.sbs/microzoneamento-sismico/)
+- [Monitoramento Escavacoes](https://macae.geotecnia1.sbs/monitoramento-escavacoes/)
+- [Muros Contencao](https://macae.geotecnia1.sbs/muros-contencao/)
+- [Pavimento Flexivel](https://macae.geotecnia1.sbs/pavimento-flexivel/)
+- [Pavimento Rigido](https://macae.geotecnia1.sbs/pavimento-rigido/)
+- [Permeabilidade In Situ](https://macae.geotecnia1.sbs/permeabilidade-in-situ/)
+- [Pocos Inspecao](https://macae.geotecnia1.sbs/pocos-inspecao/)
+- [Radiers](https://macae.geotecnia1.sbs/radiers/)
+- [Refracao Sismica](https://macae.geotecnia1.sbs/refracao-sismica/)
+- [Resistividade](https://macae.geotecnia1.sbs/resistividade/)
+- [Sapatas](https://macae.geotecnia1.sbs/sapatas/)
+- [Sismica](https://macae.geotecnia1.sbs/sismica/)
+- [Sondagens Spt](https://macae.geotecnia1.sbs/sondagens-spt/)
+- [Taludes](https://macae.geotecnia1.sbs/taludes/)
+- [Triaxial](https://macae.geotecnia1.sbs/triaxial/)
+- [Tuneis Solo Mole](https://macae.geotecnia1.sbs/tuneis-solo-mole/)
+- [Vibrocompactacao](https://macae.geotecnia1.sbs/vibrocompactacao/)
+
+## Contact
+- Website: https://macae.geotecnia1.sbs/
+
+## About
+This site provides geotechnical engineering services in Macaé, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
